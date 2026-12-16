@@ -25,6 +25,4 @@ vanilla HTML, CSS, and JavaScript using the Northwind OData API.
 
 ## Time Spent
 
-## Time Spent
-
-Approximately 2 hours (in progress).
+Approximately 3.5 hours (in progress).

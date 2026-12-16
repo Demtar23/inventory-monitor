@@ -110,3 +110,11 @@ the `!important` declaration.
   and mobile screen sizes.
 - Identified unnecessary use of `!important`
   and refined the CSS selector.
+- Implemented DOM-based product rendering and summary
+  calculations with guidance from ChatGPT.
+- Manually verified product statuses and row highlighting.
+- Verified loading state behavior during API requests.
+- Tested error handling by temporarily changing
+  the API endpoint to an invalid one.
+- Verified summary calculations against manually
+  calculated values for a subset of five products.
