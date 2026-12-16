@@ -1,4 +1,3 @@
-
 # Inventory Monitor
 
 A lightweight inventory monitoring dashboard built with
@@ -25,3 +24,5 @@ vanilla HTML, CSS, and JavaScript using the Northwind OData API.
 ## Known Limitations
 
 ## Time Spent
+
+Approximately 1.5 hours (in progress).
