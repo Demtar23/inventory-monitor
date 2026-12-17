@@ -46,7 +46,7 @@ service.
 
 ## Live Demo
 
-GitHub Pages link: _to be added after deployment._
+GitHub Pages link: [Inventory Monitor — Live Demo](https://demtar23.github.io/inventory-monitor/)
 
 ## Project Structure
 
@@ -75,4 +75,4 @@ All required features have been implemented.
 
 ## Time Spent
 
-Approximately 5 hours and 15 minutes (in progress).
+Approximately 5.5 hours.
