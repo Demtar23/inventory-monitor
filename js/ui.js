@@ -6,6 +6,8 @@ const totalProducts = document.getElementById("total-products");
 const needsReorder = document.getElementById("needs-reorder");
 const stockValue = document.getElementById("stock-value");
 const visibleProductsCount = document.getElementById("visible-products-count");
+const categoryFilter = document.getElementById("category-filter");
+const emptyState = document.getElementById("empty-state");
 
 export function renderProducts(products) {
   tableBody.replaceChildren();
@@ -78,10 +80,33 @@ export function setTableVisibility(isVisible) {
 export function renderSummary(products) {
   totalProducts.textContent = products.length;
 
-  needsReorder.textContent = products.filter((product) => product.needsReorder() === true).length;
+  needsReorder.textContent = products.filter(
+    (product) => product.needsReorder() === true,
+  ).length;
 
-  stockValue.textContent = products.reduce((acc, product) => product.stockValue + acc, 0).toFixed(2);
+  stockValue.textContent = products
+    .reduce((acc, product) => product.stockValue + acc, 0)
+    .toFixed(2);
 
   visibleProductsCount.textContent = `Products shown: ${products.length}`;
+}
 
+export function renderCategories(products) {
+  const categories = new Map();
+
+  for (const product of products) {
+    categories.set(product.categoryId, product.category);
+  }
+
+  for (const [id, name] of categories) {
+    const option = document.createElement("option");
+    option.value = id;
+    option.textContent = name;
+
+    categoryFilter.append(option);
+  }
+}
+
+export function setEmpty(isEmpty) {
+  emptyState.hidden = !isEmpty;
 }

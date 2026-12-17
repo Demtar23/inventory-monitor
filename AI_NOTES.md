@@ -118,3 +118,15 @@ the `!important` declaration.
   the API endpoint to an invalid one.
 - Verified summary calculations against manually
   calculated values for a subset of five products.
+- Implemented dynamic category options using Map.
+- Implemented case-insensitive search, category
+  filtering, and price and stock sorting with
+  guidance from ChatGPT.
+- Preserved the original product array during
+  filtering and sorting.
+- Implemented empty state handling.
+- Manually tested individual and combined filters,
+  sorting options, and dynamic summary updates.
+- Verified that sorting does not change summary values.
+- Verified that empty results display zero values
+  and that clearing filters restores the products.
