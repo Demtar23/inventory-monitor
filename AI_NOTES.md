@@ -130,3 +130,5 @@ the `!important` declaration.
 - Verified that sorting does not change summary values.
 - Verified that empty results display zero values
   and that clearing filters restores the products.
+- Wrote three SQL queries using SELECT, WHERE,
+  ORDER BY, and INNER JOIN with review from ChatGPT.
